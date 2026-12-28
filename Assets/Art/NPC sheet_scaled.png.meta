@@ -1,0 +1,2041 @@
+fileFormatVersion: 2
+guid: b803dd6a8dd35ae48961f57fe2a19df2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8596046326570087878
+    second: NPC sheet_scaled_0
+  - first:
+      213: -5586184097816383774
+    second: NPC sheet_scaled_1
+  - first:
+      213: 5179521329865033240
+    second: NPC sheet_scaled_2
+  - first:
+      213: -1566864063165112808
+    second: NPC sheet_scaled_3
+  - first:
+      213: 5762691051588745040
+    second: NPC sheet_scaled_4
+  - first:
+      213: 815468530319486992
+    second: NPC sheet_scaled_5
+  - first:
+      213: 8437602473782210881
+    second: NPC sheet_scaled_6
+  - first:
+      213: 8829752361165931810
+    second: NPC sheet_scaled_7
+  - first:
+      213: 2018906406100074719
+    second: NPC sheet_scaled_8
+  - first:
+      213: -2384648479127724826
+    second: NPC sheet_scaled_9
+  - first:
+      213: 5551323847273599703
+    second: NPC sheet_scaled_10
+  - first:
+      213: 178710445211895958
+    second: NPC sheet_scaled_11
+  - first:
+      213: -1558883108041232107
+    second: NPC sheet_scaled_12
+  - first:
+      213: 3159292131321013665
+    second: NPC sheet_scaled_13
+  - first:
+      213: -8859601879627657338
+    second: NPC sheet_scaled_14
+  - first:
+      213: -238114588156726470
+    second: NPC sheet_scaled_15
+  - first:
+      213: -3374193966985480553
+    second: NPC sheet_scaled_16
+  - first:
+      213: 5810417739449344689
+    second: NPC sheet_scaled_17
+  - first:
+      213: 907926313892974582
+    second: NPC sheet_scaled_18
+  - first:
+      213: 1904009477102516060
+    second: NPC sheet_scaled_19
+  - first:
+      213: 3808651427051128374
+    second: NPC sheet_scaled_20
+  - first:
+      213: 1835426190219013105
+    second: NPC sheet_scaled_21
+  - first:
+      213: 9079000985038817284
+    second: NPC sheet_scaled_22
+  - first:
+      213: 6483219636453954465
+    second: NPC sheet_scaled_23
+  - first:
+      213: 2146631701709481534
+    second: NPC sheet_scaled_24
+  - first:
+      213: 7521969073272446392
+    second: NPC sheet_scaled_25
+  - first:
+      213: 730389297307742087
+    second: NPC sheet_scaled_26
+  - first:
+      213: -5551764754376182000
+    second: NPC sheet_scaled_27
+  - first:
+      213: -6344717776277809601
+    second: NPC sheet_scaled_28
+  - first:
+      213: 2573188863366786140
+    second: NPC sheet_scaled_29
+  - first:
+      213: -5126474166028800170
+    second: NPC sheet_scaled_30
+  - first:
+      213: -8113992673757210168
+    second: NPC sheet_scaled_31
+  - first:
+      213: 2318099956584436132
+    second: NPC sheet_scaled_32
+  - first:
+      213: 2376515236152343553
+    second: NPC sheet_scaled_33
+  - first:
+      213: 9030928192351893090
+    second: NPC sheet_scaled_34
+  - first:
+      213: -1362076157855932931
+    second: NPC sheet_scaled_35
+  - first:
+      213: 6433070660825429502
+    second: NPC sheet_scaled_36
+  - first:
+      213: -8984250748303651808
+    second: NPC sheet_scaled_37
+  - first:
+      213: -5532265776278565461
+    second: NPC sheet_scaled_38
+  - first:
+      213: -4143364589452881670
+    second: NPC sheet_scaled_39
+  - first:
+      213: 8769830054800114869
+    second: NPC sheet_scaled_40
+  - first:
+      213: 2762953485424563977
+    second: NPC sheet_scaled_41
+  - first:
+      213: 5208821064969525964
+    second: NPC sheet_scaled_42
+  - first:
+      213: -961401929832017107
+    second: NPC sheet_scaled_43
+  - first:
+      213: -484294992414694124
+    second: NPC sheet_scaled_44
+  - first:
+      213: -8216308259948816992
+    second: NPC sheet_scaled_45
+  - first:
+      213: 7661673139709695531
+    second: NPC sheet_scaled_46
+  - first:
+      213: 2047913795342639806
+    second: NPC sheet_scaled_47
+  - first:
+      213: -1799299919178598322
+    second: NPC sheet_scaled_48
+  - first:
+      213: -3140042856184812468
+    second: NPC sheet_scaled_49
+  - first:
+      213: 6707444450861524
+    second: NPC sheet_scaled_50
+  - first:
+      213: 1674882931963048546
+    second: NPC sheet_scaled_51
+  - first:
+      213: 8967889776003476508
+    second: NPC sheet_scaled_52
+  - first:
+      213: -8048215531041165656
+    second: NPC sheet_scaled_53
+  - first:
+      213: -8516229633549996626
+    second: NPC sheet_scaled_54
+  - first:
+      213: -2835612189775031920
+    second: NPC sheet_scaled_55
+  - first:
+      213: -7932124858321002339
+    second: NPC sheet_scaled_56
+  - first:
+      213: 1308002083934002490
+    second: NPC sheet_scaled_57
+  - first:
+      213: 1004709067089708418
+    second: NPC sheet_scaled_58
+  - first:
+      213: 6853505944552157409
+    second: NPC sheet_scaled_59
+  - first:
+      213: 5416934004660872629
+    second: NPC sheet_scaled_60
+  - first:
+      213: -6577951453227272554
+    second: NPC sheet_scaled_61
+  - first:
+      213: -7767531237600433515
+    second: NPC sheet_scaled_62
+  - first:
+      213: -7843461538233298279
+    second: NPC sheet_scaled_63
+  - first:
+      213: 4880199567011891532
+    second: NPC sheet_scaled_64
+  - first:
+      213: -8693106093634079731
+    second: NPC sheet_scaled_65
+  - first:
+      213: -7108506839262521318
+    second: NPC sheet_scaled_66
+  - first:
+      213: 8984327238728097321
+    second: NPC sheet_scaled_67
+  - first:
+      213: -2248497351479712744
+    second: NPC sheet_scaled_68
+  - first:
+      213: -1438329196521534783
+    second: NPC sheet_scaled_69
+  - first:
+      213: 2425759314807070218
+    second: NPC sheet_scaled_70
+  - first:
+      213: -569208511653741124
+    second: NPC sheet_scaled_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NPC sheet_scaled_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1061
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0df7e865b4b880800000000000000
+      internalID: -8596046326570087878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1061
+        width: 59
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eee7bfe823e972b0800000000000000
+      internalID: -5586184097816383774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1061
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8160a2d053b51e740800000000000000
+      internalID: 5179521329865033240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1061
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ed7b7af61614ae0800000000000000
+      internalID: -1566864063165112808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1061
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057f448baf039ff40800000000000000
+      internalID: 5762691051588745040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_5
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 1061
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010f33bce40215b00800000000000000
+      internalID: 815468530319486992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 965
+        width: 59
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141febddeb2681570800000000000000
+      internalID: 8437602473782210881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 965
+        width: 59
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22546fd8df4998a70800000000000000
+      internalID: 8829752361165931810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_8
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 965
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd00b520ea8940c10800000000000000
+      internalID: 2018906406100074719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_9
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 965
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec9a67b7d608eed0800000000000000
+      internalID: -2384648479127724826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_10
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 965
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2d5ed70a34a0d40800000000000000
+      internalID: 5551323847273599703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_11
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 965
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698c18cf338ea7200800000000000000
+      internalID: 178710445211895958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 869
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51178d2921cbd5ae0800000000000000
+      internalID: -1558883108041232107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_13
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 869
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5631d647f08db20800000000000000
+      internalID: 3159292131321013665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_14
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 869
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f0969d70f5c0580800000000000000
+      internalID: -8859601879627657338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_15
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 869
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33741d2b0c02bcf0800000000000000
+      internalID: -238114588156726470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_16
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 869
+        width: 56
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796709ad6747c21d0800000000000000
+      internalID: -3374193966985480553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_17
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 869
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2a18c2620c2a050800000000000000
+      internalID: 5810417739449344689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 773
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff02dd0c2a999c00800000000000000
+      internalID: 907926313892974582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_19
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 773
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c573ca318866c6a10800000000000000
+      internalID: 1904009477102516060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_20
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 773
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636caa63b4c0bd430800000000000000
+      internalID: 3808651427051128374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_21
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 773
+        width: 53
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbe37f356eb87910800000000000000
+      internalID: 1835426190219013105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_22
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 773
+        width: 56
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40809a41b471ffd70800000000000000
+      internalID: 9079000985038817284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_23
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 773
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3dca7e8e509f950800000000000000
+      internalID: 6483219636453954465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 674
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e366cfbc82e5acd10800000000000000
+      internalID: 2146631701709481534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_25
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 674
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdd0efd407636860800000000000000
+      internalID: 7521969073272446392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_26
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 674
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f66c5323dd22a00800000000000000
+      internalID: 730389297307742087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_27
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 674
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017bfd2de5b24f2b0800000000000000
+      internalID: -5551764754376182000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_28
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 674
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36dad85cc803f7a0800000000000000
+      internalID: -6344717776277809601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_29
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 674
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ce7fc43adc5b320800000000000000
+      internalID: 2573188863366786140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_30
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 578
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fe2af38ea1bd8b0800000000000000
+      internalID: -5126474166028800170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_31
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 578
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9549a27ae456f80800000000000000
+      internalID: -8113992673757210168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 578
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a15012f0ab8b2020800000000000000
+      internalID: 2318099956584436132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_33
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 578
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf92614041bf020800000000000000
+      internalID: 2376515236152343553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_34
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 578
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266f131d75d445d70800000000000000
+      internalID: 9030928192351893090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_35
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 578
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdd7f573fee81de0800000000000000
+      internalID: -1362076157855932931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_36
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 482
+        width: 62
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5bc71aeabd64950800000000000000
+      internalID: 6433070660825429502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_37
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 482
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc2568b87815380800000000000000
+      internalID: -8984250748303651808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_38
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 482
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad8dd176917933b0800000000000000
+      internalID: -5532265776278565461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_39
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 482
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af09abebbdfcf76c0800000000000000
+      internalID: -4143364589452881670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_40
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 482
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4c7e468f1b4b970800000000000000
+      internalID: 8769830054800114869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_41
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 482
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90798a56e8bf75620800000000000000
+      internalID: 2762953485424563977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_42
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 386
+        width: 62
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca941c3923794840800000000000000
+      internalID: 5208821064969525964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_43
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 386
+        width: 59
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23dcfdd90a68a2f0800000000000000
+      internalID: -961401929832017107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_44
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 386
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4152f9235407749f0800000000000000
+      internalID: -484294992414694124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_45
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 386
+        width: 53
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a594a06b2fc9fd80800000000000000
+      internalID: -8216308259948816992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_46
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 386
+        width: 59
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b265c85902bb35a60800000000000000
+      internalID: 7661673139709695531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_47
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 386
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2250e1fb6ab6c10800000000000000
+      internalID: 2047913795342639806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_48
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 293
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4878f0b14a9707e0800000000000000
+      internalID: -1799299919178598322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_49
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 293
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ce991b8a35c64d0800000000000000
+      internalID: -3140042856184812468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_50
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 293
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d128db9264d71000800000000000000
+      internalID: 6707444450861524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_51
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 293
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262b50817216e3710800000000000000
+      internalID: 1674882931963048546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_52
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 293
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c6b83cc38547c70800000000000000
+      internalID: 8967889776003476508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_53
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 293
+        width: 44
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae6284ad9efe4090800000000000000
+      internalID: -8048215531041165656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_54
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 197
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eade89ae44640d980800000000000000
+      internalID: -8516229633549996626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_55
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 197
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09111b3bcb1e5a8d0800000000000000
+      internalID: -2835612189775031920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_56
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 197
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d902bb1b77e6be190800000000000000
+      internalID: -7932124858321002339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_57
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 197
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d5b5a17f4f62210800000000000000
+      internalID: 1308002083934002490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_58
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 197
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2850f76c29171fd00800000000000000
+      internalID: 1004709067089708418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_59
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 197
+        width: 44
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e03f0b585b8c1f50800000000000000
+      internalID: 6853505944552157409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_60
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 101
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5ab8fe6c0dc2b40800000000000000
+      internalID: 5416934004660872629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_61
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 101
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696bf98310c66b4a0800000000000000
+      internalID: -6577951453227272554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_62
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 101
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a63195e7f243490800000000000000
+      internalID: -7767531237600433515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_63
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 101
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9925a24994d662390800000000000000
+      internalID: -7843461538233298279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_64
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 101
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4942c856a3f9b340800000000000000
+      internalID: 4880199567011891532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_65
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 101
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04382ed012eb5780800000000000000
+      internalID: -8693106093634079731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_66
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 5
+        width: 65
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18925231b2895d90800000000000000
+      internalID: -7108506839262521318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_67
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 5
+        width: 50
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e114ac50ebeac70800000000000000
+      internalID: 8984327238728097321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_68
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 5
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81425a6629bbbc0e0800000000000000
+      internalID: -2248497351479712744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_69
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 5
+        width: 53
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cac24367370a0ce0800000000000000
+      internalID: -1438329196521534783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_70
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 5
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e9bad9e370aa120800000000000000
+      internalID: 2425759314807070218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NPC sheet_scaled_71
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 5
+        width: 44
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdffbbdfd3c918f0800000000000000
+      internalID: -569208511653741124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NPC sheet_scaled_0: -8596046326570087878
+      NPC sheet_scaled_1: -5586184097816383774
+      NPC sheet_scaled_10: 5551323847273599703
+      NPC sheet_scaled_11: 178710445211895958
+      NPC sheet_scaled_12: -1558883108041232107
+      NPC sheet_scaled_13: 3159292131321013665
+      NPC sheet_scaled_14: -8859601879627657338
+      NPC sheet_scaled_15: -238114588156726470
+      NPC sheet_scaled_16: -3374193966985480553
+      NPC sheet_scaled_17: 5810417739449344689
+      NPC sheet_scaled_18: 907926313892974582
+      NPC sheet_scaled_19: 1904009477102516060
+      NPC sheet_scaled_2: 5179521329865033240
+      NPC sheet_scaled_20: 3808651427051128374
+      NPC sheet_scaled_21: 1835426190219013105
+      NPC sheet_scaled_22: 9079000985038817284
+      NPC sheet_scaled_23: 6483219636453954465
+      NPC sheet_scaled_24: 2146631701709481534
+      NPC sheet_scaled_25: 7521969073272446392
+      NPC sheet_scaled_26: 730389297307742087
+      NPC sheet_scaled_27: -5551764754376182000
+      NPC sheet_scaled_28: -6344717776277809601
+      NPC sheet_scaled_29: 2573188863366786140
+      NPC sheet_scaled_3: -1566864063165112808
+      NPC sheet_scaled_30: -5126474166028800170
+      NPC sheet_scaled_31: -8113992673757210168
+      NPC sheet_scaled_32: 2318099956584436132
+      NPC sheet_scaled_33: 2376515236152343553
+      NPC sheet_scaled_34: 9030928192351893090
+      NPC sheet_scaled_35: -1362076157855932931
+      NPC sheet_scaled_36: 6433070660825429502
+      NPC sheet_scaled_37: -8984250748303651808
+      NPC sheet_scaled_38: -5532265776278565461
+      NPC sheet_scaled_39: -4143364589452881670
+      NPC sheet_scaled_4: 5762691051588745040
+      NPC sheet_scaled_40: 8769830054800114869
+      NPC sheet_scaled_41: 2762953485424563977
+      NPC sheet_scaled_42: 5208821064969525964
+      NPC sheet_scaled_43: -961401929832017107
+      NPC sheet_scaled_44: -484294992414694124
+      NPC sheet_scaled_45: -8216308259948816992
+      NPC sheet_scaled_46: 7661673139709695531
+      NPC sheet_scaled_47: 2047913795342639806
+      NPC sheet_scaled_48: -1799299919178598322
+      NPC sheet_scaled_49: -3140042856184812468
+      NPC sheet_scaled_5: 815468530319486992
+      NPC sheet_scaled_50: 6707444450861524
+      NPC sheet_scaled_51: 1674882931963048546
+      NPC sheet_scaled_52: 8967889776003476508
+      NPC sheet_scaled_53: -8048215531041165656
+      NPC sheet_scaled_54: -8516229633549996626
+      NPC sheet_scaled_55: -2835612189775031920
+      NPC sheet_scaled_56: -7932124858321002339
+      NPC sheet_scaled_57: 1308002083934002490
+      NPC sheet_scaled_58: 1004709067089708418
+      NPC sheet_scaled_59: 6853505944552157409
+      NPC sheet_scaled_6: 8437602473782210881
+      NPC sheet_scaled_60: 5416934004660872629
+      NPC sheet_scaled_61: -6577951453227272554
+      NPC sheet_scaled_62: -7767531237600433515
+      NPC sheet_scaled_63: -7843461538233298279
+      NPC sheet_scaled_64: 4880199567011891532
+      NPC sheet_scaled_65: -8693106093634079731
+      NPC sheet_scaled_66: -7108506839262521318
+      NPC sheet_scaled_67: 8984327238728097321
+      NPC sheet_scaled_68: -2248497351479712744
+      NPC sheet_scaled_69: -1438329196521534783
+      NPC sheet_scaled_7: 8829752361165931810
+      NPC sheet_scaled_70: 2425759314807070218
+      NPC sheet_scaled_71: -569208511653741124
+      NPC sheet_scaled_8: 2018906406100074719
+      NPC sheet_scaled_9: -2384648479127724826
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
